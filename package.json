@@ -1,0 +1,13 @@
+{
+  "name": "signature-summit-lead-otp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Signature Summit lead generation with Twilio Verify OTP and dual Google Sheets integration",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test tests/leads.test.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

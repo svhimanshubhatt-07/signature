@@ -208,3 +208,26 @@ footer a { display: inline-block; padding-block: .4rem; }  /* easier to tap */
   .foot .legal { grid-template-columns: 1fr auto; }
   .foot .legal a { margin: 0 0 0 1.5rem; }
 }
+
+/* Inline OTP Verification Panel (matches existing beige & gold card design) */
+.card.lead .field.is-locked { opacity: .68; pointer-events: none; }
+.otp-panel { margin-top: 1rem; padding-top: .95rem; border-top: 1px solid rgba(107, 78, 31, .25); }
+.otp-panel[hidden] { display: none; }
+.otp-title { font: 400 .74rem/1.3 var(--display); letter-spacing: .12em; text-transform: uppercase; color: var(--gold-deep); }
+.otp-sub { font-size: .82rem; color: rgba(20, 16, 10, .78); margin-top: .35rem; line-height: 1.45; }
+.otp-phone { font-weight: 700; color: var(--ink); white-space: nowrap; }
+.otp-digits { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: .45rem; margin-top: .8rem; }
+.otp-digit { width: 100%; height: var(--tap); text-align: center; font: 600 1.15rem/1 var(--body); color: var(--ink); background: #fff; border: 1.5px solid rgba(107, 78, 31, .4); border-radius: var(--r); outline: none; padding: 0; }
+.otp-digit:focus { border-color: var(--gold-deep); box-shadow: 0 0 0 3px rgba(168, 132, 63, .25); }
+.otp-digit.bad { border-color: #a4302b; }
+.otp-actions { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .6rem; margin-top: .75rem; font-size: .8rem; }
+.otp-link { background: none; border: 0; padding: .2rem 0; font: 600 .8rem/1.3 var(--body); color: var(--gold-deep); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.otp-link[disabled] { opacity: .55; cursor: default; text-decoration: none; }
+.otp-msg { font-size: .82rem; margin-top: .55rem; min-height: 1.1rem; }
+.otp-msg.err { display: block; color: #a4302b; margin-top: .55rem; }
+.otp-msg.ok { display: block; color: #266039; margin-top: .55rem; }
+.status.ok { color: #266039; }
+@media (max-width: 480px) {
+  .otp-digits { gap: .35rem; }
+  .otp-digit { height: 46px; font-size: 1.05rem; }
+}
